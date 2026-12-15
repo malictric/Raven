@@ -7,17 +7,17 @@
 
 ---
 
-## Thumbnail Proyek
+## Thumbnail Project
 
 <div align="center">
   <img src="LT1_TH169_Membuka_Firefox_lewat_terminal_di_antiX_Linux_(Acer_ES1_131_C3V5,_Celeron_N3050,_8GB_DDR3L_RAM).png" width="100%" alt="Raven Project Thumbnail">
 </div>
 
-## Tentang Proyek
+## Tentang Project
 
 Dokumentasi eksperimen membuka Firefox melalui terminal di antiX Linux.
 
-## Informasi Proyek
+## Informasi Project
 
 - **Tanggal:** 9 November 2026
 - **Sistem Operasi:** antiX Linux
