@@ -27,9 +27,11 @@ Dokumentasi eksperimen membuka Firefox melalui terminal di antiX Linux.
 
 ## Isi Dokumentasi
 
-- Logo Raven Project
-- Thumbnail eksperimen
-- Video demonstrasi
+- [Logo Raven Project](1Raven-Red.png)
+- [Catatan Eksperimen](LT1_Link_Membuka_Firefox_lewat_terminal_di_antiX_Linux_\(Acer_ES1_131_C3V5,_Celeron_N3050,_8GB_DDR3L_RAM\).txt)
+- [Thumbnail Proyek](LT1_TH169_Membuka_Firefox_lewat_terminal_di_antiX_Linux_\(Acer_ES1_131_C3V5,_Celeron_N3050,_8GB_DDR3L_RAM\).jpg)
+- [Video Demonstrasi](LT1_Video_Membuka_Firefox_lewat_terminal_di_antiX_Linux_\(Acer_ES1_131_C3V5,_Celeron_N3050,_8GB_DDR3L_RAM\).mp4)
+
 
 ## Tujuan
 
