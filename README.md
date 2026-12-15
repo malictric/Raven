@@ -7,12 +7,6 @@
 
 ---
 
-## Thumbnail Project
-
-<div align="center">
-  <img src="LT1_TH169_Membuka_Firefox_lewat_terminal_di_antiX_Linux_(Acer_ES1_131_C3V5,_Celeron_N3050,_8GB_DDR3L_RAM).png" width="100%" alt="Raven Project Thumbnail">
-</div>
-
 ## Tentang Project
 
 Dokumentasi eksperimen membuka Firefox melalui terminal di antiX Linux.
@@ -31,13 +25,16 @@ Dokumentasi eksperimen membuka Firefox melalui terminal di antiX Linux.
 - [Catatan Eksperimen](LT1_Link_Membuka_Firefox_lewat_terminal_di_antiX_Linux_\(Acer_ES1_131_C3V5,_Celeron_N3050,_8GB_DDR3L_RAM\).txt)
 - [Thumbnail Proyek](LT1_TH169_Membuka_Firefox_lewat_terminal_di_antiX_Linux_\(Acer_ES1_131_C3V5,_Celeron_N3050,_8GB_DDR3L_RAM\).png)
 
+
 ## Video Demonstrasi
 
 <div align="center">
-  <video src="LT1_Video_Membuka_Firefox_lewat_terminal_di_antiX_Linux_(Acer_ES1_131_C3V5,_Celeron_N3050,_8GB_DDR3L_RAM).mp4" width="100%" controls>
-  </video>
-</div>
 
+[![Tonton Video Raven Project](https://img.youtube.com/vi/NdzW8ieRE3k/maxresdefault.jpg)](https://youtu.be/NdzW8ieRE3k)
+
+**Klik gambar untuk menonton video di YouTube.**
+
+</div>
 
 
 ## Tujuan
