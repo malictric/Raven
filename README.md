@@ -1,6 +1,6 @@
 
 <div align="center">
-  <img src="1Raven_Red.png" width="180" alt="Raven Project Logo">
+  <img src="1Raven_Red.png" width="100%" alt="Raven Project Logo">
   <h1>RAVEN PROJECT</h1>
   <p>Dokumentasi eksperimen Linux</p>
 </div>
