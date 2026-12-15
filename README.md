@@ -33,6 +33,15 @@ Dokumentasi eksperimen membuka Firefox melalui terminal di antiX Linux.
 - [Video Demonstrasi](LT1_Video_Membuka_Firefox_lewat_terminal_di_antiX_Linux_\(Acer_ES1_131_C3V5,_Celeron_N3050,_8GB_DDR3L_RAM\).mp4)
 
 
+## Video Demonstrasi
+
+<div align="center">
+  <video src="LT1_Video_Membuka_Firefox_lewat_terminal_di_antiX_Linux_(Acer_ES1_131_C3V5,_Celeron_N3050,_8GB_DDR3L_RAM).mp4" width="100%" controls>
+  </video>
+</div>
+
+
+
 ## Tujuan
 
 Mendokumentasikan proses membuka Firefox melalui terminal di lingkungan antiX Linux.
