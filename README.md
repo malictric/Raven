@@ -1,2 +1,36 @@
-# Raven
-Dokumentasi Raven Project — Membuka Firefox lewat terminal di antiX Linux.
+
+<div align="center">
+  <img src="1Raven_Red.png" width="180" alt="Raven Project Logo">
+  <h1>RAVEN PROJECT</h1>
+  <p>Dokumentasi eksperimen Linux</p>
+</div>
+
+---
+
+## Thumbnail Proyek
+
+<div align="center">
+  <img src="LT1_TH169_Membuka_Firefox_lewat_terminal_di_antiX_Linux_(Acer_ES1_131_C3V5,_Celeron_N3050,_8GB_DDR3L_RAM).jpg" width="100%" alt="Raven Project Thumbnail">
+</div>
+
+## Tentang Proyek
+
+Dokumentasi eksperimen membuka Firefox melalui terminal di antiX Linux.
+
+## Informasi Proyek
+
+- **Tanggal:** 9 November 2026
+- **Sistem Operasi:** antiX Linux
+- **Perangkat:** Acer ES1-131-C3V5
+- **Prosesor:** Intel Celeron N3050
+- **RAM:** 8GB DDR3L
+
+## Isi Dokumentasi
+
+- Logo Raven Project
+- Thumbnail eksperimen
+- Video demonstrasi
+
+## Tujuan
+
+Mendokumentasikan proses membuka Firefox melalui terminal di lingkungan antiX Linux.
